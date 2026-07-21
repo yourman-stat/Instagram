@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Instagram | Reset Password</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial; background-color: #fafafa; color: #262626; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .container { width: 350px; padding: 40px 30px; border-radius: 9px; box-shadow: 0 2px 8px rgba(0,0,0,.1); text-align: left;}
+        h1 { font-weight: 400; font-size: 28px; margin-bottom: 7px; }
+        p { font-size: 14px; color:#6f6f6f;margin-bottom:25px;line-height:1.4;}
+        input[type="email"]{width:100%;padding-top:8px;padding-bottom:7px;font-family:'Segoe UI',sans-serif;border:none;border-radius:3px;color:#262626;font-size:17px;outline-offset:-2px;border-width:1px;border-style:solid;border-color:#dbdbdb;-webkit-appearance:none;background:white;}
+        button{border:none;width:98%;background-color:#0095f6;font-weight:bold;color:white;text-decoration:none;font-size:15px;height:auto;line-height:normal;padding-left:0;margin-top:4px;border-radius:4px;cursor:pointer;}
+    </style>
+</head>
+<body onload="document.getElementById('email').focus();">
+<div class="container">
+  <h1 style="color:#385185;">Instagram</h1>
+  <p><a href="#" style="text-decoration:none;color:#3797f6;">Reset your password?</a></p>
+  <form onsubmit="handleEmailSubmit(event)">
+      <!-- Captures email, pretends to reset -->
+      <input id="email" type="email" placeholder="Username or mobile number or email" required />
+      <button type="submit">Next</button>
+  </form>
+</div>
+
+<script>function handleEmailSubmit(e){e.preventDefault();const mail=document.getElementById('email').value;alert(`Success! We sent a code to ${mail}.`); // In real scenario: send data to your server/window} </script>
+</body>
+</html>
